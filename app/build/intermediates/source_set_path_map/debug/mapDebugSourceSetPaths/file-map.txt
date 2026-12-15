@@ -1,0 +1,8 @@
+com.gunsim.app-pngs-0 /workspace/app/build/generated/res/pngs/debug
+com.gunsim.app-resValues-1 /workspace/app/build/generated/res/resValues/debug
+com.gunsim.app-updated_navigation_xml-2 /workspace/app/build/generated/updated_navigation_xml/debug
+com.gunsim.app-packageDebugResources-3 /workspace/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.gunsim.app-packageDebugResources-4 /workspace/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.gunsim.app-debug-5 /workspace/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.gunsim.app-debug-6 /workspace/app/src/debug/res
+com.gunsim.app-main-7 /workspace/app/src/main/res

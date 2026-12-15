@@ -1,0 +1,16 @@
+# ninja log v5
+6	2277	1797351848220847685	CMakeFiles/gunsim.dir/core/renderer.cpp.o	4c72203efa968bf8
+0	2648	1797351848587851384	CMakeFiles/gunsim.dir/android/jni.cpp.o	471ef1029530eac1
+1	4385	1797351850332869271	CMakeFiles/gunsim.dir/core/glutil.cpp.o	b10063febda9f75b
+2278	5297	1797351851245878759	CMakeFiles/gunsim.dir/core/gunscene.cpp.o	c4b808fda4192a69
+5297	5339	1797351851301879341	/workspace/app/build/intermediates/cxx/Debug/6192f93l/obj/arm64-v8a/libgunsim.so	b4d53f2119db676c
+7	1993	1797352533478928592	CMakeFiles/gunsim.dir/core/renderer.cpp.o	4c72203efa968bf8
+2	2893	1797352534381937764	CMakeFiles/gunsim.dir/android/jni.cpp.o	471ef1029530eac1
+3	4612	1797352536088955374	CMakeFiles/gunsim.dir/core/glutil.cpp.o	b10063febda9f75b
+1994	5385	1797352536847963204	CMakeFiles/gunsim.dir/core/gunscene.cpp.o	c4b808fda4192a69
+5385	5560	1797352537053965329	/workspace/app/build/intermediates/cxx/Debug/6192f93l/obj/arm64-v8a/libgunsim.so	b4d53f2119db676c
+8	3828	1797352727000926131	CMakeFiles/gunsim.dir/android/jni.cpp.o	471ef1029530eac1
+12	7209	1797352730371960864	CMakeFiles/gunsim.dir/core/gunscene.cpp.o	c4b808fda4192a69
+7209	7308	1797352730513962315	/workspace/app/build/intermediates/cxx/Debug/6192f93l/obj/arm64-v8a/libgunsim.so	b4d53f2119db676c
+6	5423	1797353006248806083	CMakeFiles/gunsim.dir/core/gunscene.cpp.o	c4b808fda4192a69
+5423	5625	1797353006483808491	/workspace/app/build/intermediates/cxx/Debug/6192f93l/obj/arm64-v8a/libgunsim.so	b4d53f2119db676c
