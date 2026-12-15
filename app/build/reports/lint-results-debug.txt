@@ -1,0 +1,91 @@
+/workspace/gradle/wrapper/gradle-wrapper.properties:3: Warning: A newer version of Gradle than 8.14.6 is available: 8.14.9 [AndroidGradlePluginVersion]
+distributionUrl=https\://services.gradle.org/distributions/gradle-8.14.6-bin.zip
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "AndroidGradlePluginVersion":
+   This detector looks for usage of the Android Gradle Plugin where the
+   version you are using is not the current stable release. Using older
+   versions is fine, and there are cases where you deliberately want to stick
+   with an older version. However, you may simply not be aware that a more
+   recent version is available, and that is what this lint check helps find.
+
+/workspace/app/src/main/AndroidManifest.xml:24: Warning: Fixed screen orientations will be ignored in most cases, starting from Android 16. Android is moving toward a model where apps are expected to adapt to various orientations, display sizes, and aspect ratios. [DiscouragedApi]
+            android:screenOrientation="sensorLandscape">
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "DiscouragedApi":
+   Discouraged APIs are allowed and are not deprecated, but they may be unfit
+   for common use (e.g. due to slow performance or subtle behavior).
+
+/workspace/app/src/main/java/com/gunsim/app/ui/Widgets.kt:266: Warning: Avoid object allocations during draw/layout operations (preallocate and reuse instead) [DrawAllocation]
+            glow = RadialGradient(cx, cy, r * 1.22f, intArrayOf(
+                   ^
+/workspace/app/src/main/java/com/gunsim/app/ui/Widgets.kt:269: Warning: Avoid object allocations during draw/layout operations (preallocate and reuse instead) [DrawAllocation]
+            disc = RadialGradient(cx - r * 0.25f, cy - r * 0.3f, r * 1.25f, intArrayOf(
+                   ^
+
+   Explanation for issues of type "DrawAllocation":
+   You should avoid allocating objects during a drawing or layout operation.
+   These are called frequently, so a smooth UI can be interrupted by garbage
+   collection pauses caused by the object allocations.
+
+   The way this is generally handled is to allocate the needed objects up
+   front and to reuse them for each drawing operation.
+
+   Some methods allocate memory on your behalf (such as Bitmap.create), and
+   these should be handled in the same way.
+
+/workspace/app/src/main/java/com/gunsim/app/GunSurfaceView.kt:10: Warning: Custom view GunSurfaceView is missing constructor used by tools: (Context) or (Context,AttributeSet) or (Context,AttributeSet,int) [ViewConstructor]
+class GunSurfaceView(context: Context, private val host: Host) : GLSurfaceView(context) {
+      ~~~~~~~~~~~~~~
+/workspace/app/src/main/java/com/gunsim/app/ui/SettingsPanel.kt:26: Warning: Custom view SettingsPanel is missing constructor used by tools: (Context) or (Context,AttributeSet) or (Context,AttributeSet,int) [ViewConstructor]
+class SettingsPanel(context: Context, private val host: Host) : FrameLayout(context) {
+      ~~~~~~~~~~~~~
+/workspace/app/src/main/java/com/gunsim/app/ui/Widgets.kt:307: Warning: Custom view IconButton is missing constructor used by tools: (Context) or (Context,AttributeSet) or (Context,AttributeSet,int) [ViewConstructor]
+class IconButton(context: Context, private val kind: Int) : View(context) {
+      ~~~~~~~~~~
+
+   Explanation for issues of type "ViewConstructor":
+   Some layout tools (such as the Android layout editor) need to find a
+   constructor with one of the following signatures:
+   * View(Context context)
+   * View(Context context, AttributeSet attrs)
+   * View(Context context, AttributeSet attrs, int defStyle)
+
+   If your custom view needs to perform initialization which does not apply
+   when used in a layout editor, you can surround the given code with a check
+   to see if View#isInEditMode() is false, since that method will return false
+   at runtime but true within a user interface editor.
+
+/workspace/app/src/main/java/com/gunsim/app/GunSurfaceView.kt:56: Warning: Custom view GunSurfaceView overrides onTouchEvent but not performClick [ClickableViewAccessibility]
+    override fun onTouchEvent(event: MotionEvent): Boolean {
+                 ~~~~~~~~~~~~
+
+   Explanation for issues of type "ClickableViewAccessibility":
+   If a View that overrides onTouchEvent or uses an OnTouchListener does not
+   also implement performClick and call it when clicks are detected, the View
+   may not handle accessibility actions properly. Logic handling the click
+   actions should ideally be placed in View#performClick as some accessibility
+   services invoke performClick when a click action should occur.
+
+/workspace/app/src/main/java/com/gunsim/app/MainActivity.kt:178: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                loadingText.text = "此设备不支持 OpenGL ES 3.0 浮点渲染目标，无法运行"
+                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/app/src/main/java/com/gunsim/app/ui/SettingsPanel.kt:318: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+        bigCaption?.text = "$name　·　${parts.joinToString(" / ")}"
+                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "SetTextI18n":
+   When calling TextView#setText
+   * Never call Number#toString() to format numbers; it will not handle
+   fraction separators and locale-specific digits properly. Consider using
+   String#format with proper format specifications (%d or %f) instead.
+   * Do not pass a string literal (e.g. "Hello") to display text. Hardcoded
+   text can not be properly translated to other languages. Consider using
+   Android resource strings instead.
+   * Do not build messages by concatenating text chunks. Such messages can not
+   be properly translated.
+
+   https://developer.android.com/guide/topics/resources/localization.html
+
+0 errors, 10 warnings

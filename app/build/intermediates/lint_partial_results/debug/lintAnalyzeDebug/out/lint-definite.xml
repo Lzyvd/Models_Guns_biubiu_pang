@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.13.2" type="incidents">
+
+    <incident
+        id="AndroidGradlePluginVersion"
+        severity="warning"
+        message="A newer version of Gradle than 8.14.6 is available: 8.14.9">
+        <fix-replace
+            description="Update to 8.14.9"
+            oldString="8.14.6"
+            replacement="8.14.9"
+            priority="0"/>
+        <location
+            file="../gradle/wrapper/gradle-wrapper.properties"
+            line="3"
+            column="17"
+            startOffset="81"
+            endLine="3"
+            endColumn="81"
+            endOffset="145"/>
+    </incident>
+
+    <incident
+        id="DiscouragedApi"
+        severity="warning"
+        message="Fixed screen orientations will be ignored in most cases, starting from Android 16. Android is moving toward a model where apps are expected to adapt to various orientations, display sizes, and aspect ratios.">
+        <show-url
+            description="Show https://developer.android.com/adaptive-apps"
+            url="https://developer.android.com/adaptive-apps"/>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*manifest*0}"
+            line="24"
+            column="13"
+            startOffset="1044"
+            endLine="24"
+            endColumn="56"
+            endOffset="1087"/>
+    </incident>
+
+    <incident
+        id="DrawAllocation"
+        severity="warning"
+        message="Avoid object allocations during draw/layout operations (preallocate and reuse instead)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gunsim/app/ui/Widgets.kt"
+            line="266"
+            column="20"
+            startOffset="9883"
+            endLine="268"
+            endColumn="63"
+            endOffset="10096"/>
+    </incident>
+
+    <incident
+        id="DrawAllocation"
+        severity="warning"
+        message="Avoid object allocations during draw/layout operations (preallocate and reuse instead)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gunsim/app/ui/Widgets.kt"
+            line="269"
+            column="20"
+            startOffset="10116"
+            endLine="271"
+            endColumn="44"
+            endOffset="10366"/>
+    </incident>
+
+    <incident
+        id="ViewConstructor"
+        severity="warning"
+        message="Custom view `GunSurfaceView` is missing constructor used by tools: `(Context)` or `(Context,AttributeSet)` or `(Context,AttributeSet,int)`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gunsim/app/GunSurfaceView.kt"
+            line="10"
+            column="7"
+            startOffset="313"
+            endLine="10"
+            endColumn="21"
+            endOffset="327"/>
+    </incident>
+
+    <incident
+        id="ViewConstructor"
+        severity="warning"
+        message="Custom view `SettingsPanel` is missing constructor used by tools: `(Context)` or `(Context,AttributeSet)` or `(Context,AttributeSet,int)`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gunsim/app/ui/SettingsPanel.kt"
+            line="26"
+            column="7"
+            startOffset="799"
+            endLine="26"
+            endColumn="20"
+            endOffset="812"/>
+    </incident>
+
+    <incident
+        id="ViewConstructor"
+        severity="warning"
+        message="Custom view `IconButton` is missing constructor used by tools: `(Context)` or `(Context,AttributeSet)` or `(Context,AttributeSet,int)`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gunsim/app/ui/Widgets.kt"
+            line="307"
+            column="7"
+            startOffset="11740"
+            endLine="307"
+            endColumn="17"
+            endOffset="11750"/>
+    </incident>
+
+    <incident
+        id="ClickableViewAccessibility"
+        severity="warning"
+        message="Custom view `GunSurfaceView` overrides `onTouchEvent` but not `performClick`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gunsim/app/GunSurfaceView.kt"
+            line="56"
+            column="18"
+            startOffset="1827"
+            endLine="56"
+            endColumn="30"
+            endOffset="1839"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gunsim/app/MainActivity.kt"
+            line="178"
+            column="37"
+            startOffset="7138"
+            endLine="178"
+            endColumn="69"
+            endOffset="7170"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gunsim/app/ui/SettingsPanel.kt"
+            line="318"
+            column="28"
+            startOffset="14056"
+            endLine="318"
+            endColumn="66"
+            endOffset="14094"/>
+    </incident>
+
+</incidents>

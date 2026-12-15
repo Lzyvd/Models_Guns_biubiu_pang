@@ -1,0 +1,17 @@
+slide_travel 56.0
+hammer_pivot 4.5 0.0 -8.5
+hammer_cock_deg 50.0
+trigger_travel 3.2
+muzzle 187.6 0.0 14.6
+eject_port 73.0 -11.65 20.0
+breech 57.0 0.0 14.6
+mag_axis -0.3090169943749474 0.0 -0.9510565162951535
+mag_ref 55.5 0.0 -39.5
+mag_seat 11.01808111181301 0.0 -109.0
+mag_out_dist 128.0
+laser 153.6 0.0 -17.2
+spring_x0 76.0
+spring_x1 183.5
+grip_half_width 16.55
+bbox_min -17.0 -16.55 -111.4
+bbox_max 187.6 16.55 30.2
